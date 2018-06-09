@@ -22,7 +22,7 @@ The binding system then allows you to bind form the controls datacontext. Which 
 
 To help with accessing the value of your dependency object it is recommended to create a setter and a getter method which wrap and unwrap the value stored.
 #### Example: IDependencyObject<Float>
-```
+```java
 public class ScaleableControl extends AbstractSimpleUIElement
 {
 
@@ -56,7 +56,7 @@ Now that we know how to get data into controls. The thing that remains is: how d
 BlockOut uses an event framework for this. To use events create a field of type; `Event<Control, EventArgs>`.
 As you can see you need a class that represents the events arguments. This can be usefull for callbacks, but also to output data, in case of for example a TextBox you can have a TextChanged Event which outputs the new text for use.
 #### Example: Event
-```
+```java
 public class ClickableControl extends AbstractSimpleUIElement implements IClickAcceptingUIElement
 {
     
