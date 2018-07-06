@@ -107,4 +107,3 @@ This is the reason why the `IUIElement`-Interface does not have any methods to d
 
 But how do i get the data from the server to the client, you are asking? You do not need to worry about that, as long as you mark a control dirty during its update on the server side, it will automagically send the data to the client. 
 
-
