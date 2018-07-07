@@ -32,3 +32,7 @@ Select the Minecraft Client run configuration and change the Option: Classpath o
 Save the configuration and run it. 
 
 Your game should load the BlockOut_testmod, you can verify this by checking the mod list in game.
+
+Create a world and run: `/bo_test` as a command. It opens the BlockOut test UI. Checkout the Testmods source code for more commands that open a test UI. And add your own.
+
+Happy bug hunting.
