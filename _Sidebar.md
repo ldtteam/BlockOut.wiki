@@ -2,7 +2,7 @@
 ### General
 [Welcome](https://github.com/ldtteam/BlockOut/wiki/Welcome)
 
-##Guides
+## Guides
 ### Controls.
 #### New control guides:
 [Guide 1: Creating a new Control](https://github.com/ldtteam/BlockOut/wiki/Creating-a-new-Control)
