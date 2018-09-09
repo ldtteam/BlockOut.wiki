@@ -22,3 +22,22 @@ If you use texture sheets, or only need a specific region of a image, you can de
   }
 }
 ```
+### Templates
+Templates are easily defined by their template file path in a ResourceLocation.
+```json
+{
+  "id":"template:test_template", //Id of the resource
+  "data":"modid:test_template.json" //RL of the template. Now located under /assets/modid/test_template.json
+}
+```
+### Itemstacks
+ItemStacks are defined in the usual json to NBT format:
+```json
+{
+  "id":"itemstack:test_stack", //Id of the resource
+  "data":{
+    "item":"minecraft:diamond_pickaxe",
+    "damage":50"
+  }
+}
+```
