@@ -2,6 +2,7 @@
 ### General
 [Welcome](https://github.com/ldtteam/BlockOut/wiki/Welcome)
 
+##Guides
 ### Controls.
 #### New control guides:
 [Guide 1: Creating a new Control](https://github.com/ldtteam/BlockOut/wiki/Creating-a-new-Control)
@@ -15,8 +16,15 @@
 #### Existing controls:
 **Section to be created**
 
-### UIs and Containers
+### UIs and Containers:
 **Section to be created**
+
+### Styles and Resources:
+[Guide 1: Styles, resources and static elements.](https://github.com/ldtteam/BlockOut/wiki/Styles,-resources-and-static-elements.)
 
 ### Debugging BlockOut
 [Guide 1: Debugging BlockOut](https://github.com/ldtteam/BlockOut/wiki/Debugging-BlockOut)
+
+## General Information:
+### Styles and Resources:
+[Collection 1: Resource types.](https://github.com/ldtteam/BlockOut/wiki/Resource-types.)
