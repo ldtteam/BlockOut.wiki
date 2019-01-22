@@ -14,7 +14,9 @@
 [Guide 4: Registering your new Control to BlockOut](https://github.com/ldtteam/BlockOut/wiki/Registering-your-new-Control-to-BlockOut)
 
 #### Existing controls:
-**Section to be created**
+[Simple Controls](https://github.com/ldtteam/BlockOut/wiki/Controls/SimpleControls.md)
+
+[Hosting Controls](https://github.com/ldtteam/BlockOut/wiki/Controls/HostingControls.md)
 
 ### UIs and Containers:
 **Section to be created**
