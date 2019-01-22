@@ -1,0 +1,11 @@
+# The <CONTROL_NAME>
+## Description
+<CONTROL_DESCRIPTION>
+##Properties
+### Required
+<REQUIRED_CONTROL_PROPERTIES>
+### Optional
+<OPTIONAL_CONTROL_PROPERTIES>
+##Definition
+###JSON
+<EXAMPLARY_JSON_DEF>
