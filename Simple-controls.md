@@ -84,8 +84,8 @@ An invisible control can not accept any input.
 
 #### Enabled (Default: true)
 Indicates if this control can accept input, if it is visible.
-##Definition
-###JSON
+## Definition
+### JSON
 See the individual controls for more details.
 Json property order does not matter.
 ```json

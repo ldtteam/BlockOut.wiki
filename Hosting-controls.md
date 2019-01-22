@@ -30,7 +30,7 @@ Padding | padding | The distance from this controls borders that controls need t
 ##### Padding (0,0,0,0)
 Defines the distance a child control is minimally even when its `margin` property is set to `0,0,0,0`.
 
-##Definition
+## Definition
 ### JSON
 ```json
 {

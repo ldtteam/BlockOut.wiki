@@ -6,6 +6,6 @@
 <REQUIRED_CONTROL_PROPERTIES>
 ### Optional
 <OPTIONAL_CONTROL_PROPERTIES>
-##Definition
-###JSON
+## Definition
+### JSON
 <EXAMPLARY_JSON_DEF>
